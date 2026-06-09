@@ -3,13 +3,13 @@
 
 <p align="left"> <a href="https://twitter.com/nitindabar1" target="blank"><img src="https://img.shields.io/twitter/follow/nitindabar1?logo=twitter&style=for-the-badge" alt="nitindabar1" /></a> </p>
 
-- 🔭 I’m currently working on **AI , vector embeddings & RAG base projects**
+-  I’m currently working on **AI , vector embeddings & RAG base projects**
 
-- 🌱 I’m currently learning **generative AI**
+-  I’m currently learning **generative AI**
 
-- 👯 I’m looking to collaborate on **MERN and AI projects**
+-  I’m looking to collaborate on **MERN and AI projects**
 
-- 📫 How to reach me **www.linkedin.com/in/nitinyadav101**
+-  How to reach me **www.linkedin.com/in/nitinyadav101**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
